@@ -2,34 +2,6 @@
   "version": 1,
   "delivered": [
     {
-      "fingerprint": "34ff5fcba3ce3095395c18786ab86bdd49cae5ca0702c89b845ce25c30b89045",
-      "deliveredAt": "2026-06-23T23:20:13.275Z"
-    },
-    {
-      "fingerprint": "4cdf5598936027345db92cfa42006c8de4d52cd778ec68e0d37306f0c60b473a",
-      "deliveredAt": "2026-06-23T23:20:13.275Z"
-    },
-    {
-      "fingerprint": "30e2aa3a1bc0f660cd21f14ead1b14b2113eeaaec8d0fd6b4b921317ae0958c2",
-      "deliveredAt": "2026-06-23T23:20:13.275Z"
-    },
-    {
-      "fingerprint": "6891f6204b7dfed4e8cfc7ad7320b8537f475747eafd49ffb92fb1ba1b7ef19f",
-      "deliveredAt": "2026-06-23T23:20:13.275Z"
-    },
-    {
-      "fingerprint": "28cf7d7e5d8771b8eab935b7a9d7f3473a7a612087524561cc4d935b4102b6e6",
-      "deliveredAt": "2026-06-23T23:20:13.275Z"
-    },
-    {
-      "fingerprint": "827990e2680d11e86bb5d2690fae3fee0a4a4dba20acee2e7f7b8ba8f5d0be6d",
-      "deliveredAt": "2026-06-23T23:20:13.275Z"
-    },
-    {
-      "fingerprint": "fc8463b22ac6d80d79d9769377e0d19dbcacf7b57129b9ad820ba8d8401c763c",
-      "deliveredAt": "2026-06-23T23:20:13.275Z"
-    },
-    {
       "fingerprint": "55f416467054e9243c527321f2fcb5664c96ccab6030e2b9fba767a86280ec73",
       "deliveredAt": "2026-06-24T23:20:44.047Z"
     },
@@ -2928,6 +2900,46 @@
     {
       "fingerprint": "819ddd966de24c51cd06802c61dd8d04abbc72c26cea8ec3caf7a1be8ec35932",
       "deliveredAt": "2026-12-20T00:54:20.200Z"
+    },
+    {
+      "fingerprint": "8735b20d74eb7964bb34367201aa38de2e2296d1708294234a78a5ba2b9b4cf8",
+      "deliveredAt": "2026-12-21T01:15:25.647Z"
+    },
+    {
+      "fingerprint": "cf585a26f56a3b38f67f77afcebce2a8dc6a7530064a3d4c50540fb4c3c04936",
+      "deliveredAt": "2026-12-21T01:15:25.647Z"
+    },
+    {
+      "fingerprint": "d326cdf23e4a06b4c7a3afe5b80d62152f9c362ea74a4ac3ad7c42027a2c68bc",
+      "deliveredAt": "2026-12-21T01:15:25.647Z"
+    },
+    {
+      "fingerprint": "768b515af3eca5fb02bf3d6e5ec02e82e3f2769d41e08e0a8225f8133af8a12f",
+      "deliveredAt": "2026-12-21T01:15:25.647Z"
+    },
+    {
+      "fingerprint": "72ac6f0c25a861d53f9a401b235c39b85b0846931cab83893695fe1b301b6faa",
+      "deliveredAt": "2026-12-21T01:15:25.647Z"
+    },
+    {
+      "fingerprint": "5e36df8fe25cc37f53e07a6652ea82ce5db7aeb5f0b35a33bcf4397ce494cc5e",
+      "deliveredAt": "2026-12-21T01:15:25.647Z"
+    },
+    {
+      "fingerprint": "820b403021b9cc3820f1498799d9694b42d4798002528f15af178a8ea8e46236",
+      "deliveredAt": "2026-12-21T01:15:25.647Z"
+    },
+    {
+      "fingerprint": "debbe811af435b73fbbf5c6fc9c8ef59f28b771bacfe26459cdbf7444dfb295c",
+      "deliveredAt": "2026-12-21T01:15:25.647Z"
+    },
+    {
+      "fingerprint": "730068de04c0ddb9c75f58581037d8ce9ef198558d07199a63af6e2d1d5e8ceb",
+      "deliveredAt": "2026-12-21T01:15:25.647Z"
+    },
+    {
+      "fingerprint": "4705bc930c6173f1ec9d68f24a829fbc203f5c29ba2693aa1085a9605ceabefd",
+      "deliveredAt": "2026-12-21T01:15:25.647Z"
     }
   ]
 }
