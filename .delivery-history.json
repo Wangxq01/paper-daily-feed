@@ -2,10 +2,6 @@
   "version": 1,
   "delivered": [
     {
-      "fingerprint": "b5e7203b04bfde6e88a713a909a2c3d1ade17a5bcc69e9642f0d867e6cca2bc8",
-      "deliveredAt": "2026-06-26T23:21:16.351Z"
-    },
-    {
       "fingerprint": "6aa4bafcd7dcea0a066504eaf2b152a3a56ed1cf9d48108a6d0d10ef0e8f43c0",
       "deliveredAt": "2026-06-27T23:16:00.292Z"
     },
@@ -3016,6 +3012,46 @@
     {
       "fingerprint": "d4422ecf190e3012ffbe45b946227d6479727acee70b09c2414bc77b233d80d8",
       "deliveredAt": "2026-12-23T02:16:00.757Z"
+    },
+    {
+      "fingerprint": "8a2e215fb4f0cf5f4c4809b8bda4b8496110a8cc4ceeca605e52fe3d24da402a",
+      "deliveredAt": "2026-12-24T02:32:59.117Z"
+    },
+    {
+      "fingerprint": "41e5290bfdfadf6b83ee801487af9eeea11cbf51ac4b0472ae85e52bf830aa80",
+      "deliveredAt": "2026-12-24T02:32:59.117Z"
+    },
+    {
+      "fingerprint": "0fb06c1904464b5b632998791f75f1db453368393861bac94a24dbf3fcd89516",
+      "deliveredAt": "2026-12-24T02:32:59.117Z"
+    },
+    {
+      "fingerprint": "d2af7958f4612bd77db24445af1170231d78f88794e7383bc69785ce79136fd7",
+      "deliveredAt": "2026-12-24T02:32:59.117Z"
+    },
+    {
+      "fingerprint": "e179b672629ccbd6cc61cc5beff43427fed8a680909c0f181b16a920da75d038",
+      "deliveredAt": "2026-12-24T02:32:59.117Z"
+    },
+    {
+      "fingerprint": "b2975c428d6ff2adaab9628e0a059ff399f09746a7fb9b9c400f0b89e0faf6de",
+      "deliveredAt": "2026-12-24T02:32:59.117Z"
+    },
+    {
+      "fingerprint": "53518bcf2b6eea11de5e07b23e5b03db5f6779ac6e2e68ccfaa9d537111fd760",
+      "deliveredAt": "2026-12-24T02:32:59.117Z"
+    },
+    {
+      "fingerprint": "953b33341d3df79bf799ab176e54415769aa66ec374c098fe37d5978b24340c6",
+      "deliveredAt": "2026-12-24T02:32:59.117Z"
+    },
+    {
+      "fingerprint": "73274b354e89c4f2e124e762a6323cad8d5cb390112263706e3bd0c317c4b704",
+      "deliveredAt": "2026-12-24T02:32:59.117Z"
+    },
+    {
+      "fingerprint": "c2a14c9add36678a42c8c1fd47be113710b87627f64511ea75828bdc6ba2efb1",
+      "deliveredAt": "2026-12-24T02:32:59.117Z"
     }
   ]
 }
